@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Olicom Technologies — CCTV, Wi-Fi &amp; Networks in Kisumu</title>
+<meta name="description" content="Olicom Technologies: CCTV, Wi-Fi, access-point installation, network optimisation, cyber security and captive portals in Kisumu, Kenya.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b3a8f'/%3E%3Cpath d='M16 5l9 4v7c0 6-4 10-9 12-5-2-9-6-9-12V9l9-4z' fill='%23ffd400'/%3E%3C/svg%3E">
+<style>
+/* Lock colours before first paint. */
+html, body { background:#fffdf5 !important; color:#0a0a0a; }
+
+@font-face{font-family:"Inter";src:url("inter-latin.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
+:root{
+  --paper:#fffdf5;
+  --yellow:#ffd400;
+  --yellow-soft:#fff6cc;
+  --blue:#1b3a8f;
+  --blue-deep:#102465;
+  --ink:#0a0a0a;
+  --muted:#5a5f68;
+  --hair:rgba(10,10,10,.13);
+  --hair-soft:rgba(10,10,10,.07);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{
+  font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  min-height:100vh;min-height:100dvh;overflow-x:clip;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  text-rendering:optimizeLegibility;
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+::selection{background:rgba(255,212,0,.5);color:var(--ink)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:4px}
+
+.page{
+  position:relative;
+  width:min(100% - 2 * clamp(22px,5vw,88px),1440px);
+  min-height:100vh;min-height:100dvh;margin-inline:auto;
+  display:grid;grid-template-rows:auto 1fr auto;
+}
+.page::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(ellipse 40% 35% at 92% 12%,rgba(255,212,0,.14),transparent 72%),
+    radial-gradient(ellipse 35% 40% at 5% 85%,rgba(27,58,143,.06),transparent 72%);
+}
+
+/* ---------- header ---------- */
+.header{
+  display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px;
+  padding:clamp(18px,2.4vh,28px) 0 8px;
+}
+.brand-block{justify-self:start;display:flex;align-items:center;gap:clamp(20px,2.6vw,42px)}
+.brand-col{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.brand{display:inline-flex;align-items:center}
+.brand img{display:block;width:auto;height:200px}
+
+.title-banner{display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.title-banner .title{
+  font-size:clamp(40px,4.6vw,68px);font-weight:800;line-height:.88;letter-spacing:-.055em;
+  text-transform:uppercase;color:var(--ink);
+}
+.title-banner .title .accent{color:var(--blue)}
+.title-banner .rule{
+  width:clamp(90px,10vw,150px);height:5px;margin-top:12px;border-radius:3px;background:var(--yellow);
+  transform-origin:left;
+}
+.title-banner .sub{
+  margin-top:12px;font-size:10px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--blue);
+}
+.nav{display:flex;align-items:center;gap:clamp(18px,2.6vw,38px);justify-self:end}
+.nav a{
+  position:relative;font-size:12.5px;font-weight:500;letter-spacing:.01em;color:var(--muted);
+  transition:color .25s ease;
+}
+.nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--yellow);
+  transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease);
+}
+.nav a:hover{color:var(--ink)}
+.nav a:hover::after{transform:scaleX(1)}
+.nav .nav-cta{
+  display:inline-flex;align-items:center;gap:9px;height:38px;padding:0 18px;border-radius:999px;
+  background:var(--blue);color:#fff;font-size:12.5px;font-weight:600;
+}
+.nav .nav-cta::after{display:none}
+.nav .nav-cta svg{width:15px;height:15px;transition:transform .3s var(--ease)}
+.nav .nav-cta:hover{background:var(--blue-deep)}
+.nav .nav-cta:hover svg{transform:translateX(3px)}
+
+/* ---------- hero ---------- */
+.hero{
+  display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr);
+  gap:clamp(44px,6vw,96px);align-items:center;
+  padding:clamp(26px,5vh,60px) 0 clamp(30px,5vh,58px);
+}
+.brand-location{
+  display:flex;align-items:center;gap:10px;margin-top:2px;
+  font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);
+}
+.brand-location .bar{width:22px;height:3px;background:var(--yellow);border-radius:2px;transform-origin:left}
+
+.eyebrow{
+  display:flex;align-items:center;gap:12px;
+  font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);
+}
+.eyebrow .bar{width:26px;height:4px;background:var(--yellow);border-radius:2px;transform-origin:left}
+.eyebrow .rule{height:1px;width:clamp(40px,5vw,70px);background:var(--blue);opacity:.45;transform-origin:left}
+
+h1{
+  margin-top:0;
+  font-size:clamp(46px,6.8vw,98px);
+  font-weight:800;line-height:.93;letter-spacing:-.062em;text-transform:uppercase;color:var(--ink);
+}
+.line{display:block;overflow:hidden;padding:.02em .1em .12em 0}
+.line>span{display:block}
+.line .accent{color:var(--blue)}
+.line .mark{
+  position:relative;display:inline-block;color:var(--ink);
+}
+.line .mark::after{
+  content:"";position:absolute;left:-2%;right:-2%;bottom:.04em;height:.2em;
+  background:var(--yellow);z-index:-1;transform:scaleX(0);transform-origin:left;
+  animation:mark 1.1s var(--ease) 1.05s both;
+}
+
+.lede{
+  max-width:520px;margin-top:28px;
+  font-size:clamp(15px,1.2vw,17px);line-height:1.65;letter-spacing:-.012em;color:var(--muted);
+}
+.lede strong{color:var(--ink);font-weight:600}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:22px;margin-top:32px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  height:52px;padding:0 24px;border-radius:999px;
+  background:var(--blue);color:#fff;
+  font-size:14px;font-weight:600;letter-spacing:-.01em;
+  transition:transform .3s var(--ease),background .3s ease,box-shadow .3s ease;
+}
+.btn:hover{background:var(--blue-deep);transform:translateY(-2px);box-shadow:0 10px 24px rgba(27,58,143,.2)}
+.btn:active{transform:scale(.98)}
+.btn svg{width:17px;height:17px;transition:transform .3s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.text-link{
+  display:inline-flex;align-items:center;gap:9px;
+  font-size:13.5px;font-weight:600;color:var(--blue);
+}
+.text-link svg{width:15px;height:15px;transition:transform .3s var(--ease)}
+.text-link:hover svg{transform:translateX(3px)}
+
+/* ---------- right: approach ---------- */
+.approach{border-left:1px solid var(--hair);padding-left:clamp(28px,3.4vw,52px)}
+.approach-label{
+  display:flex;align-items:center;gap:10px;
+  font-size:10.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);
+  margin-bottom:22px;
+}
+.approach-label::before{content:"";width:8px;height:8px;background:var(--yellow);border-radius:2px}
+.step{
+  display:grid;grid-template-columns:34px 1fr;gap:18px;
+  padding:18px 0;border-top:1px solid var(--hair-soft);
+}
+.step:first-of-type{border-top:1px solid var(--hair)}
+.step .idx{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--blue);padding-top:3px}
+.step h2{font-size:15px;font-weight:650;letter-spacing:-.015em;line-height:1.2;color:var(--ink)}
+.step p{margin-top:6px;font-size:12.5px;line-height:1.5;color:var(--muted)}
+.approach-note{
+  margin-top:20px;padding:16px 0 0;border-top:1px solid var(--hair);
+  font-size:13px;line-height:1.55;color:var(--ink);max-width:32ch;font-weight:500;
+}
+.approach-note b{background:var(--yellow);padding:0 4px}
+
+/* ---------- contact strip ---------- */
+.contact{
+  display:flex;align-items:center;justify-content:space-between;gap:28px;
+  border-top:1px solid var(--hair);padding:20px 0 max(28px,env(safe-area-inset-bottom));
+}
+.contact-group{display:flex;align-items:flex-start;gap:12px;min-width:0}
+.contact-group svg{width:18px;height:18px;flex:none;color:var(--blue);margin-top:1px}
+.contact-group span{display:block;font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--blue)}
+.contact-group strong{display:block;margin-top:5px;font-size:13px;font-weight:500;line-height:1.4;letter-spacing:-.01em;color:var(--ink)}
+.contact-group a strong{transition:color .25s ease}
+.contact-group a:hover strong{color:var(--blue)}
+
+/* ---------- entrance ---------- */
+.appear{opacity:1;animation-duration:1s;animation-fill-mode:both;animation-timing-function:var(--ease);animation-delay:var(--d,0s)}
+.appear--soft{animation-name:in-soft}
+.appear--line>span{animation:in-line 1s var(--ease) both;animation-delay:var(--d,0s)}
+.appear--bar{animation-name:in-bar;animation-duration:.9s}
+.appear--rule{animation-name:in-rule;animation-duration:1.2s}
+.appear--step{animation-name:in-step}
+.is-in{animation:none!important;opacity:1!important;transform:none!important;clip-path:none!important}
+.is-in>span{animation:none!important;transform:none!important;opacity:1!important}
+
+@keyframes in-soft{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes in-line{from{transform:translateY(112%)}to{transform:none}}
+@keyframes in-bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes in-rule{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes in-step{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes mark{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+@media (max-width:1000px){
+  .hero{grid-template-columns:1fr;gap:40px}
+  .approach{border-left:0;border-top:1px solid var(--hair);padding:26px 0 0}
+  .approach-label{margin-bottom:6px}
+  .step{padding:15px 0}
+}
+@media (max-width:760px){
+  .page{width:calc(100% - 40px)}
+  .header{grid-template-columns:1fr;grid-template-rows:auto auto;gap:14px;padding-top:18px}
+  .brand-block{gap:12px}
+  .brand img{height:92px}
+  .brand-location{font-size:8px;gap:6px}
+  .brand-location .bar{width:14px;height:2.5px}
+  .title-banner .title{font-size:clamp(24px,6.6vw,30px)}
+  .title-banner .rule{width:66px;height:4px;margin-top:8px}
+  .title-banner .sub{font-size:7px;letter-spacing:.16em;margin-top:8px}
+  .nav{justify-self:start;align-self:center;gap:14px}
+  .nav{gap:16px}
+  .nav a:not(.nav-cta){display:none}
+  .hero{padding-top:24px;padding-bottom:34px}
+  h1{font-size:clamp(42px,11vw,64px);margin-top:0;letter-spacing:-.06em}
+  .lede{margin-top:20px}
+  .actions{align-items:stretch;flex-direction:column;gap:16px;margin-top:26px}
+  .btn{width:100%;height:50px}
+  .text-link{justify-content:center}
+  .contact{flex-direction:column;align-items:flex-start;gap:18px;padding-bottom:26px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .appear,.appear>span{opacity:1!important;transform:none!important}
+  .line .mark::after{transform:scaleX(1)!important}
+}
+</style>
+</head>
+<body style="background:#fffdf5;color:#0a0a0a">
+<div class="page">
+  <header class="header">
+    <div class="brand-block">
+      <div class="brand-col">
+        <a class="brand appear appear--soft" style="--d:.05s" href="#top" aria-label="Olicom Technologies, back to top">
+          <img src="olicom-logo-new.png" alt="Olicom Technologies — Your Partner in Technology" width="1721" height="1653">
+        </a>
+        <div class="brand-location appear appear--soft" style="--d:.2s">
+          <span class="bar appear appear--bar" style="--d:.34s" aria-hidden="true"></span>
+          <span>Kisumu, Kenya</span>
+        </div>
+      </div>
+      <div class="title-banner appear appear--soft" style="--d:.14s">
+        <span class="title">OLICOM<br><span class="accent">TECHNOLOGIES</span></span>
+        <span class="rule appear appear--bar" style="--d:.5s" aria-hidden="true"></span>
+        <span class="sub">Your Partner in Technology</span>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Primary">
+      <a class="appear appear--soft" style="--d:.12s" href="#approach">Approach</a>
+      <a class="appear appear--soft" style="--d:.18s" href="#contact">Contact</a>
+      <a class="nav-cta appear appear--soft" style="--d:.24s" href="tel:+254769261982">
+        Call the team
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M11 6l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </nav>
+  </header>
+
+  <main class="hero" id="top">
+    <div>
+      <h1>
+        <span class="line appear appear--line" style="--d:.32s"><span>CCTV, Wi-Fi</span></span>
+        <span class="line appear appear--line" style="--d:.48s"><span class="accent">&amp; networks.</span></span>
+      </h1>
+
+      <p class="lede appear appear--soft" style="--d:.7s">
+        <strong>CCTV, Wi-Fi and network specialists.</strong>
+      </p>
+
+      <div class="actions">
+        <a class="btn appear appear--soft" style="--d:.82s" href="tel:+254769261982">
+          Book a site survey
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M11 6l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="text-link appear appear--soft" style="--d:.92s" href="#approach">
+          See how we work
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 4v11M6 11l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <aside class="approach" id="approach" aria-label="How we work">
+      <p class="approach-label appear appear--soft" style="--d:.5s">How we work</p>
+      <div class="step appear appear--step" style="--d:.6s">
+        <span class="idx">01</span>
+        <div><h2>Survey the site</h2><p>Walk the space, map coverage and agree the brief before anything is installed.</p></div>
+      </div>
+      <div class="step appear appear--step" style="--d:.72s">
+        <span class="idx">02</span>
+        <div><h2>Install to spec</h2><p>Cameras, access points, extenders and network hardware placed with purpose.</p></div>
+      </div>
+      <div class="step appear appear--step" style="--d:.84s">
+        <span class="idx">03</span>
+        <div><h2>Optimise &amp; secure</h2><p>Tune the network, harden access, configure portals and hand over cleanly.</p></div>
+      </div>
+      <p class="approach-note appear appear--soft" style="--d:.96s"><b>One team</b> from first visit to final handover.</p>
+    </aside>
+  </main>
+
+  <section class="contact" id="contact" aria-label="Contact details">
+    <div class="contact-group appear appear--soft" style="--d:1.02s">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.7 7-11a7 7 0 1 0-14 0c0 5.3 7 11 7 11z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.5"/></svg>
+      <div><span>Find us</span><strong>Mega City Plaza, 3rd Floor · P.O. Box 254 · 40100 Kisumu, Kenya</strong></div>
+    </div>
+    <div class="contact-group appear appear--soft" style="--d:1.12s">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.2 3.5l3 5-2.2 2.2c1.1 2.4 3.1 4.4 5.5 5.5l2.2-2.2 5 3-1 3.4c-.2.7-.9 1.2-1.7 1.1C9.7 20.8 3.2 14.3 2.3 6.2c-.1-.8.4-1.5 1.1-1.7l2.8-1z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      <div><span>Call us</span><a href="tel:+254769261982"><strong>+254 769 261 982</strong></a></div>
+    </div>
+  </section>
+</div>
+
+<script>
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.appear').forEach(function(el){
+    el.addEventListener('animationend',function(){el.classList.add('is-in');},{once:true});
+  });
+  requestAnimationFrame(function(){
+    requestAnimationFrame(function(){
+      document.querySelectorAll('.appear').forEach(function(el){
+        var running=[];
+        if(el.getAnimations){
+          try{running=el.getAnimations({subtree:true});}catch(e){running=el.getAnimations();}
+          running=running.filter(function(a){return a.playState!=='idle';});
+        }
+        if(!running.length)el.classList.add('is-in');
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
